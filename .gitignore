@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+
+# Local experiment outputs
+runs/
+pseudo/
+tvpa_pe_cache/
+datasets/
+data/
+
+# Do not accidentally add large local assets beyond the final archived files.
+*.zip
+*.7z
+*.rar
+
+# Common editor/system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
